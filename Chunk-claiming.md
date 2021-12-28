@@ -7,4 +7,4 @@ On MineWoods we have a custom chunk claiming system to provide safety to the com
 
 _There will be more commands and features coming soon._
 
-**NOTE:** A helpful mod to install and use is [https://www.curseforge.com/minecraft/mc-mods/chunkborders](https://www.curseforge.com/minecraft/mc-mods/chunkborders) or any mod that allows you to see chunk borders.
+**NOTE:** A helpful mod to install and use is [https://www.curseforge.com/minecraft/mc-mods/chunkborders](https://www.curseforge.com/minecraft/mc-mods/chunkborders) or any mod that allows you to see chunk borders. **ALTERNATIVELY:** You can use the key combo `f3 + g`
