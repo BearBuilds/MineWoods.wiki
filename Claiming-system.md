@@ -15,3 +15,5 @@ These are all the commands currently supported by our current claims plugin. Som
 `/claimeject <player> | /eject <player>` Ejects a player from the claim you are standing in.
 
 `/Claiminfo` Shows information about the claim you are currently standing in.
+
+**NOTE:** `Default` rank only receives `1024` claim blocks.
