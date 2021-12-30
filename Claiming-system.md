@@ -10,3 +10,8 @@ These are all the commands currently supported by our current claims plugin. Som
 
 `/Unclaim | /Removeclaim` Removes the claim you are currently standing in.
 
+`/Unclaimsubclaim | /Removesubclaim` Removes the subclaim you are currently standing in.
+
+`/claimeject <player> | /eject <player>` Ejects a player from the claim you are standing in.
+
+`/Claiminfo` Shows information about the claim you are currently standing in.
